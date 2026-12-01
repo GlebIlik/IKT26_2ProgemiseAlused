@@ -10,9 +10,9 @@
 
             Console.WriteLine("Laius");
             double width = double.Parse(Console.ReadLine());
-            for (int row = 1; row <= height; row++)
+            for (int row = 1; row <= width; row++)
             {
-                for (int column = 1; column <= width; column++)
+                for (int column = 1; column <= height; column++)
                 {
                     string mark;
                     if (row == column || row + column <= +1)
